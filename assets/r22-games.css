@@ -1,0 +1,15 @@
+/* R22: typography only, scoped to the two existing game sections. */
+.inner-r12 .game-features{background:linear-gradient(125deg,#fffdf7,#fff 65%);}
+.munch-words{display:flex;flex-wrap:wrap;align-items:center;gap:10px clamp(14px,3vw,32px);margin:14px 0 18px;padding:5px 0;}
+.munch-words span{display:inline-block;font-weight:900;line-height:1.25;letter-spacing:-.035em;color:#a75a0e;font-size:clamp(24px,4vw,40px);transform:rotate(-4deg);text-shadow:1px 2px 0 #ffe3a5;}
+.munch-words span:nth-child(2){color:#45742a;font-size:clamp(20px,3.3vw,33px);transform:rotate(2deg);text-shadow:1px 2px 0 #dcebc3;}
+.munch-words span:nth-child(3){color:#7822a5;transform:rotate(-6deg);text-shadow:1px 2px 0 #e9d1f7;}
+.inner-r12 .munch-note{font-weight:800;color:#63308a;margin:0;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 18px;}
+.munch-note small{font-weight:500;color:#63596a;font-size:12px;}
+.inner-r12 .r15-screen{background:linear-gradient(120deg,#eef8e4,#fffdf6 75%);grid-template-columns:minmax(0,185px) minmax(0,1fr);gap:clamp(15px,3vw,32px);}
+.r15-screen img{height:280px;box-shadow:0 4px 12px #38532220;}
+.inner-r12 .world-copy h2{color:#45702d;font-size:clamp(14px,2vw,19px);font-weight:750;margin-bottom:10px;}
+.inner-r12 .world-copy .world-lead{font-weight:850;font-size:clamp(21px,3.4vw,32px);line-height:1.4;letter-spacing:-.035em;margin:0 0 10px;}
+.world-lead strong{color:#a75a0e;font-size:1.12em;}
+.world-quip{display:inline-block;font-weight:850;color:#7225a0;font-size:clamp(13px,1.8vw,17px);margin-top:12px;padding:5px 10px;border:2px solid #e3cce8;border-radius:8px;transform:rotate(-2deg);background:#fff;}
+@media(max-width:760px){.munch-words{gap:9px 14px;margin:10px 0 14px}.munch-words span{font-size:clamp(19px,6vw,29px)}.munch-words span:nth-child(2){font-size:clamp(17px,5vw,24px)}.inner-r12 .r15-screen{grid-template-columns:minmax(0,96px) minmax(0,1fr);padding:14px;gap:12px;align-items:start}.r15-screen img{width:100%;height:auto}.inner-r12 .world-copy h2{font-size:13px;line-height:1.45}.inner-r12 .world-copy .world-lead{font-size:19px}.inner-r12 .world-copy p{font-size:13px;line-height:1.65}.world-quip{font-size:12px;padding:4px 6px;line-height:1.4}.munch-note small{font-size:11px}}

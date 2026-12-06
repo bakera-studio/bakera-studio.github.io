@@ -1,0 +1,5 @@
+.store-links[hidden],.store-links a[hidden]{display:none!important}
+.store-links{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin:16px 0;}
+.store-links a{display:inline-flex;align-items:center;max-width:100%;text-decoration:none;}
+.store-links img{display:block;height:48px;width:auto;max-width:100%;object-fit:contain;}
+.store-links a:focus-visible{outline:3px solid #7926a5;outline-offset:4px;border-radius:5px;}

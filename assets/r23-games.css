@@ -1,0 +1,20 @@
+/* Scoped to game introduction pages; system rounded font where available. */
+.inner-r12 .games-page .game-features,.inner-r12 .games-page .r15-screen{font-family:'Hiragino Maru Gothic ProN','Yu Gothic','Meiryo','Noto Sans CJK JP',sans-serif;color:#382c39;border:1px solid #e8d5b8;}
+.inner-r12 .games-page .game-features{background:radial-gradient(ellipse at 94% 0%,#ffedbb 0%,transparent 55%),#fffaf1;border-top:5px solid #e5a447;}
+.inner-r12 .game-features h2{color:#592477;font-size:clamp(23px,3vw,32px);font-weight:800;}
+.munch-words{gap:12px 24px;margin:18px 0 22px;}
+.munch-words span{font-family:'Hiragino Maru Gothic ProN','Arial Rounded MT Bold','Noto Sans CJK JP',sans-serif;font-size:clamp(25px,4vw,42px);font-weight:900;color:#a34a12;text-shadow:2px 3px 0 #ffdda0;}
+.munch-words span:nth-child(2){color:#35652b;font-size:clamp(22px,3.4vw,35px);text-shadow:2px 3px 0 #d9edbd;}
+.munch-words span:nth-child(3){color:#70228b;text-shadow:2px 3px 0 #e7c8f2;}
+.inner-r12 .game-features .feature-lead{font-size:clamp(18px,2.3vw,24px);font-weight:700;line-height:1.65;margin-bottom:8px;}
+.inner-r12 .game-features .feature-punch{font-weight:900;font-size:clamp(25px,3.5vw,38px);color:#70228b;line-height:1.4;margin:0 0 12px;}
+.inner-r12 .game-features .feature-detail,.inner-r12 .world-copy .world-detail{font-size:clamp(16px,1.8vw,19px);line-height:1.75;}
+.inner-r12 .munch-note{border-top:1px solid #e7d4b9;padding-top:12px;font-size:clamp(17px,2vw,21px);color:#35652b;}
+.munch-note small{font-size:14px;color:#65574d;}
+.inner-r12 .games-page .r15-screen{background:radial-gradient(ellipse at 0% 0%,#e0efc6,transparent 70%),linear-gradient(115deg,#f3f8e9,#fffaf0);border-color:#cbdcb5;border-top:5px solid #82ac56;grid-template-columns:minmax(0,195px) minmax(0,1fr);}
+.inner-r12 .world-copy h2{color:#41632f;font-size:clamp(17px,2vw,22px);font-weight:800;}
+.inner-r12 .world-copy .world-lead{font-size:clamp(24px,3.5vw,36px);color:#35263d;font-weight:900;line-height:1.4;}
+.world-lead strong{color:#a34a12;font-size:1.12em;}
+.world-quip{color:#63247c;background:#f4e7fa;border-color:#d9b7e9;font-size:clamp(15px,1.8vw,19px);padding:6px 12px;}
+.r15-screen figcaption{font-size:13px;color:#526146;}
+@media(max-width:760px){.inner-r12 .games-page .r15-screen{grid-template-columns:minmax(0,88px) minmax(0,1fr);gap:12px;padding:14px;}.inner-r12 .world-copy .world-lead{font-size:21px}.inner-r12 .world-copy h2{font-size:16px}.inner-r12 .world-copy .world-detail{font-size:15px;line-height:1.65}.munch-words{gap:8px 14px;margin:12px 0 16px}.munch-words span{font-size:clamp(22px,6vw,29px)}.munch-words span:nth-child(2){font-size:clamp(20px,5.5vw,26px)}.world-quip{font-size:14px;padding:5px 7px;transform:none}.munch-note small{font-size:13px}}
