@@ -1,0 +1,25 @@
+/* Reusable, scoped App Store screenshot gallery and game information. */
+.games-page .showcase-gallery,.games-page .showcase-details,.games-page .showcase-info{border-top:4px solid #b4a0d1}
+.games-page .showcase-hint{font-size:14px;color:#63596a;margin:0 0 14px}
+.showcase-track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;list-style:none;padding:3px 3px 10px;margin:0;min-width:0}
+.showcase-track li{min-width:0}
+.showcase-shot{display:block;border-radius:11px;overflow:hidden;box-shadow:0 3px 10px #48345b22;border:1px solid #d4d9df;background:#e7f2ea}
+.showcase-shot img{display:block;width:100%;height:auto;aspect-ratio:900/1957;object-fit:contain}
+.showcase-shot:focus-visible,.showcase-track:focus-visible{outline:3px solid #8125b6;outline-offset:2px}
+.showcase-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.showcase-feature{background:#fffaf1;border:1px solid #eadcc6;border-radius:12px;padding:16px}
+.games-page .showcase-feature h3{font-size:clamp(17px,2vw,21px);color:#592477;margin:0 0 7px;line-height:1.5}
+.games-page .showcase-feature p{margin:0;font-size:clamp(14px,1.6vw,16px);line-height:1.75;color:#382c39}
+.showcase-info dl{margin:0}.showcase-info dl>div{display:grid;grid-template-columns:minmax(0,155px) minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #eaddf0}.showcase-info dl>div:last-child{border-bottom:0}
+.showcase-info dt{color:#60308a;font-weight:750}.showcase-info dd{margin:0}
+.games-page .showcase-cta{text-align:center;background:radial-gradient(ellipse at top,#fff0cb,#f8f0ff);border:1px solid #e6d8ee;padding:24px 18px}
+.showcase-cta .store-links{justify-content:center;margin:16px 0 0}
+.showcase-dialog{box-sizing:border-box;width:min(720px,96vw);max-width:96vw;max-height:94vh;max-height:94dvh;overflow:auto;margin:auto;padding:14px;background:#fffaf1;color:#382c39;border:2px solid #d9c8e6;border-radius:16px}
+.showcase-dialog::backdrop{background:#251b30d9}
+.showcase-close{display:block;margin:0 0 8px auto;padding:7px 12px;background:white;border:1px solid #c9b5d8;border-radius:8px;color:#592477;font-weight:bold;cursor:pointer}
+.showcase-view{display:grid;grid-template-columns:38px minmax(0,1fr) 38px;gap:8px;align-items:center}
+.showcase-view .showcase-large{display:block;width:auto;max-width:100%;max-height:72vh;max-height:72dvh;object-fit:contain;margin:auto;border-radius:8px}
+.showcase-view button{height:48px;border:1px solid #c9b5d8;border-radius:10px;background:white;font-size:28px;color:#592477;cursor:pointer}
+.showcase-caption{text-align:center;margin:10px 0 0;font-size:14px}
+@media(max-width:760px){.showcase-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;gap:12px;padding-bottom:12px}.showcase-track li{flex:0 0 min(63%,230px);scroll-snap-align:start}.showcase-features{grid-template-columns:1fr;gap:10px}.showcase-feature{padding:13px}.showcase-info dl>div{grid-template-columns:minmax(0,100px) minmax(0,1fr);font-size:14px;gap:8px}.showcase-view{grid-template-columns:30px minmax(0,1fr) 30px;gap:6px}.showcase-dialog{padding:8px}.showcase-view button{height:44px}}
+@media(prefers-reduced-motion:no-preference){.showcase-shot{transition:box-shadow .15s}.showcase-shot:hover{box-shadow:0 5px 15px #48345b55}}
